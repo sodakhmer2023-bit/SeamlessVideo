@@ -25,6 +25,7 @@
 - **Loop សំឡេង៖** តភ្លេងចំណោត និងចំចង្វាក់។ រក្សាទុកជា MP3, WAV, M4A ឬ FLAC។
 - **វីដេអូ និងភ្លេង៖** export ម្តងបានឯកសារតែមួយ។
 - **រយៈពេល៖** ពីមួយជុំ រហូតដល់ 24 ម៉ោង។
+- **ប្រាប់ពេលមាន version ថ្មី៖** ពេលបើក កម្មវិធីសួរ GitHub ថាមាន version ថ្មីឬទេ។ វាមិនផ្ញើវីដេអូ ឬឯកសាររបស់អ្នកទេ។
 
 ## English
 
@@ -43,6 +44,7 @@ Needs 64-bit Windows 10 (1809) or later. To use it without installing, download 
 - **Loops audio:** joins music on a note and in time. Saves MP3, WAV, M4A or FLAC.
 - **Video with music:** one export makes one file.
 - **Any length:** from a single loop up to 24 hours.
+- **Tells you about new versions:** when it opens, the app asks GitHub for the latest version number. Your videos and files are never sent.
 
 The app includes [FFmpeg](https://ffmpeg.org) (GPL v3) and other open-source libraries. Their licences come with it.
 
