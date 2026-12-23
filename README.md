@@ -6,7 +6,7 @@
 
 *A Windows app that makes video and audio repeat smoothly, for as long as you like.*
 
-**[ទាញយក version ចុងក្រោយ / Download the latest version](https://github.com/soneykhmer20-pixel/SeamlessVideo/releases/latest)**
+**[ទាញយក version ចុងក្រោយ / Download the latest version](https://github.com/sodakhmer2023-bit/SeamlessVideo/releases/latest)**
 
 ## ភាសាខ្មែរ
 
