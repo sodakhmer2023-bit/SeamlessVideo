@@ -12,12 +12,12 @@
 
 ### ដំឡើង
 
-1. ទាញយកឯកសារ `SeamlessLoop-...-windows.zip` ពីតំណខាងលើ។
-2. ពន្លា (Extract) ឯកសារ zip ហើយទុក folder `SeamlessLoop` ទាំងមូលនៅជាមួយគ្នា។
-3. ដំឡើង FFmpeg៖ បើក Terminal រួចវាយ `winget install Gyan.FFmpeg`
-4. បើក `SeamlessLoop.exe`
+1. ទាញយក `SeamlessLoop-Setup-....exe` ពីតំណខាងលើ។
+2. បើកវា ហើយចុច Next រហូតដល់ចប់។ មិនចាំបាច់ដំឡើងអ្វីផ្សេងទៀតទេ។
 
-Windows អាចបង្ហាញសារ "Windows protected your PC" ព្រោះកម្មវិធីមិនទាន់មានហត្ថលេខាឌីជីថល។
+បើ Windows បង្ហាញ "Windows protected your PC" សូមចុច **More info** រួច **Run anyway**។ វាបង្ហាញព្រោះកម្មវិធីមិនទាន់មានហត្ថលេខាឌីជីថល។
+
+ត្រូវការ Windows 10 (1809) ឬថ្មីជាងនេះ 64-bit។ បើមិនចង់ដំឡើង សូមទាញយកឯកសារ `.zip` ពន្លាវា ហើយបើក `SeamlessLoop.exe`។
 
 ### មុខងារ
 
@@ -30,12 +30,12 @@ Windows អាចបង្ហាញសារ "Windows protected your PC" ព្�
 
 ### Install
 
-1. Download `SeamlessLoop-...-windows.zip` from the link above.
-2. Extract it and keep the whole `SeamlessLoop` folder together.
-3. Install FFmpeg: open Terminal and run `winget install Gyan.FFmpeg`
-4. Open `SeamlessLoop.exe`
+1. Download `SeamlessLoop-Setup-....exe` from the link above.
+2. Open it and follow the steps. Nothing else needs to be installed.
 
-Windows may show "Windows protected your PC" because the app is not digitally signed.
+If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. It appears because the app is not digitally signed.
+
+Needs 64-bit Windows 10 (1809) or later. To use it without installing, download the `.zip`, extract it and open `SeamlessLoop.exe`.
 
 ### What it does
 
@@ -43,5 +43,7 @@ Windows may show "Windows protected your PC" because the app is not digitally si
 - **Loops audio:** joins music on a note and in time. Saves MP3, WAV, M4A or FLAC.
 - **Video with music:** one export makes one file.
 - **Any length:** from a single loop up to 24 hours.
+
+The app includes [FFmpeg](https://ffmpeg.org) (GPL v3) and other open-source libraries. Their licences come with it.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
